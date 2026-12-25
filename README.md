@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a small Python interface for the `bhansalisoft/all-in-one-social-media-email-scraper` Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
+This project provides a small Python interface for the [bhansalisoft/all-in-one-social-media-email-scraper](https://apify.com/bhansalisoft/all-in-one-social-media-email-scraper) Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
 
 ### Features
 
-- Run the `bhansalisoft/all-in-one-social-media-email-scraper` Apify Actor.
+- Run the [bhansalisoft/all-in-one-social-media-email-scraper](https://apify.com/bhansalisoft/all-in-one-social-media-email-scraper) Apify Actor.
 - Pass Actor-specific parameters through an input JSON file without changing the wrapper.
 - Wait for the Actor run to finish.
 - Retrieve all available items from the default dataset.
